@@ -3,14 +3,22 @@ var sumDivisibleByK = function(nums, k) {
   let startSequence = 0;
   for(let i = 0; i < nums.length; i++) {
     if(nums[i] !== nums[i+1]) {
-      if(((i - startSequence) + 1) / k) {
+      if(((i - startSequence) + 1) % k == 0) {
+        total += ((i - startSequence) + 1 ) * nums[i]
       }
-      console.log(startSequence, i, (i - startSequence ) + 1, ((i - startSequence)) / k)
       startSequence = i + 1
-    
     }
   }
   return total;
+    //   const s = new Set(nums);
+    // let count = 0;
+
+    // for (let i of s) {
+    //     let cnt = nums.filter(x => x === i).length;
+    //     if (cnt % k === 0) count += i * cnt;
+    // }
+
+    // return count;
 };
 
 

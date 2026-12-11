@@ -1,16 +1,11 @@
-var search = function(nums, target) {
-    let left = 0
-    let right = nums.length - 1
-    while(left <= right) {
-        let middle = Math.floor((left + right) / 2)
-        if(target > nums[left]) {
+let rocks = 2
+const bruh = new Map()
+bruh.set(2,1)
+bruh.set(3,2)
+bruh.set(5,4)
+bruh.set("sv", 4)
 
-        } else
-    }
-};
+console.log(bruh, bruh.get("sv"))
+bruh.set("sv", bruh.get(0))
+console.log(bruh, bruh.get("sv"))
 
-const bruh = [4,5,6,7,0,1,2]
-target = 4
-console.log(bruh[0], bruh[Math.floor(bruh.length / 2)], bruh[bruh.length-1])
-console.log(search([4,5,6,7,0,1,2], 0))
-console.log(search([4,5,6,7,0,1,2], 3))
