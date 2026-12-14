@@ -9,3 +9,7 @@ console.log(bruh, bruh.get("sv"))
 bruh.set("sv", bruh.get(0))
 console.log(bruh, bruh.get("sv"))
 
+let s = "abBA";
+
+console.log(s.slice(1,2)); // B
+console.log(s.slice(2,3)); 

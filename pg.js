@@ -10,3 +10,7 @@ console.log(userMap.get("name"), userMap.size); // "Alex"
 for(let [key, value] of userMap) {
   console.log(key, value)
 }
+
+let fart = "deeznutsREbruh"
+fart = fart.slice(0, 8) + "A" + fart.slice(9, fart.length)
+console.log(fart, fart.slice(0, 8))
